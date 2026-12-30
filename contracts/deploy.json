@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "QuietChangea6b8",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
